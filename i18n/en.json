@@ -1,0 +1,62 @@
+{
+  "app": {
+    "name": "Astro-Memoire"
+  },
+  "skyView": {
+    "calibrate": "Calibrate",
+    "calibrateMessage": "Move your device in a figure-8 pattern",
+    "sensorUnavailable": "Sensors unavailable. Use drag to navigate.",
+    "locationPermission": "Location permission required",
+    "fov": "FOV"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "languageJa": "日本語",
+    "languageEn": "English",
+    "display": "Display",
+    "constellationLines": "Constellation Lines",
+    "constellationLabels": "Constellation Names",
+    "starLabels": "Star Names",
+    "location": "Location",
+    "locationAuto": "Automatic",
+    "locationManual": "Manual",
+    "latitude": "Latitude",
+    "longitude": "Longitude",
+    "about": "About",
+    "version": "Version",
+    "attribution": "Data Sources",
+    "attributionText": "Star Data: HYG Database (CC BY-SA 4.0)\nConstellation Data: d3-celestial (BSD-3-Clause)",
+    "planets": "Planets",
+    "moon": "Moon",
+    "sunIndicator": "Sun Indicator",
+    "satellites": "Satellites (ISS etc.)",
+    "starlink": "Starlink Satellites"
+  },
+  "search": {
+    "placeholder": "Search celestial objects...",
+    "noResults": "No results found"
+  },
+  "detail": {
+    "magnitude": "Magnitude",
+    "altitude": "Altitude",
+    "azimuth": "Azimuth",
+    "ra": "RA",
+    "dec": "Dec",
+    "riseTime": "Rise",
+    "setTime": "Set",
+    "constellation": "Constellation",
+    "phase": "Phase",
+    "illumination": "Illumination",
+    "newMoon": "New Moon",
+    "waxingCrescent": "Waxing Crescent",
+    "firstQuarter": "First Quarter",
+    "waxingGibbous": "Waxing Gibbous",
+    "fullMoon": "Full Moon",
+    "waningGibbous": "Waning Gibbous",
+    "thirdQuarter": "Third Quarter",
+    "waningCrescent": "Waning Crescent",
+    "visible": "Visible",
+    "belowHorizon": "Below Horizon"
+  }
+}

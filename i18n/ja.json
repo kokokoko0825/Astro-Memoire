@@ -1,0 +1,62 @@
+{
+  "app": {
+    "name": "Astro-Memoire"
+  },
+  "skyView": {
+    "calibrate": "キャリブレーション",
+    "calibrateMessage": "端末を8の字に動かしてください",
+    "sensorUnavailable": "センサーが利用できません。ドラッグで操作してください。",
+    "locationPermission": "位置情報の許可が必要です",
+    "fov": "視野角"
+  },
+  "settings": {
+    "title": "設定",
+    "language": "言語",
+    "languageJa": "日本語",
+    "languageEn": "English",
+    "display": "表示設定",
+    "constellationLines": "星座ライン",
+    "constellationLabels": "星座名",
+    "starLabels": "恒星名",
+    "location": "位置情報",
+    "locationAuto": "自動取得",
+    "locationManual": "手動設定",
+    "latitude": "緯度",
+    "longitude": "経度",
+    "about": "このアプリについて",
+    "version": "バージョン",
+    "attribution": "データ提供",
+    "attributionText": "恒星データ: HYG Database (CC BY-SA 4.0)\n星座データ: d3-celestial (BSD-3-Clause)",
+    "planets": "惑星",
+    "moon": "月",
+    "sunIndicator": "太陽インジケータ",
+    "satellites": "人工衛星 (ISS等)",
+    "starlink": "Starlink衛星"
+  },
+  "search": {
+    "placeholder": "天体を検索...",
+    "noResults": "見つかりませんでした"
+  },
+  "detail": {
+    "magnitude": "等級",
+    "altitude": "高度",
+    "azimuth": "方位角",
+    "ra": "赤経",
+    "dec": "赤緯",
+    "riseTime": "出",
+    "setTime": "没",
+    "constellation": "星座",
+    "phase": "月相",
+    "illumination": "照度",
+    "newMoon": "新月",
+    "waxingCrescent": "三日月",
+    "firstQuarter": "上弦の月",
+    "waxingGibbous": "十三夜月",
+    "fullMoon": "満月",
+    "waningGibbous": "居待月",
+    "thirdQuarter": "下弦の月",
+    "waningCrescent": "二十六夜月",
+    "visible": "地平線上",
+    "belowHorizon": "地平線下"
+  }
+}
